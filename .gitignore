@@ -1,0 +1,41 @@
+# Internal notes, QA artifacts & agent tooling (never publish)
+local_docs/
+qa/
+docs/notes/
+docs/README.md
+.agents/
+
+# Environment & secrets (never publish)
+.env
+.env.*
+**/.env
+**/.env.*
+.env.example
+**/.env.example
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+.venv/
+backend/.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+playwright-report/
+test-results/
+
+# Local databases & logs
+*.log
+*.sqlite
+*.db
+
+# OS / Editor
+.DS_Store
+Thumbs.db
