@@ -1,0 +1,193 @@
+:root {
+  --dur-instant: 90ms;
+  --dur-fast: 160ms;
+  --dur-base: 240ms;
+  --dur-slow: 400ms;
+  --dur-stage: 600ms;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+@keyframes hl-step-in-fwd {
+  from {
+    opacity: 0;
+    transform: translateX(48px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes hl-step-in-back {
+  from {
+    opacity: 0;
+    transform: translateX(-48px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes hl-check-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes hl-row-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes hl-eq-bar {
+  0%,
+  100% {
+    transform: scaleY(0.55);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes hl-marquee-glide {
+  0%,
+  14% {
+    transform: translateX(0);
+  }
+  46%,
+  60% {
+    transform: translateX(var(--marquee-shift, 0px));
+  }
+  92%,
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@keyframes hl-wave-travel {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes hl-disco-sweep-left {
+  0%,
+  100% {
+    transform: rotate(-22deg) scale(1);
+    opacity: 0.42;
+  }
+  50% {
+    transform: rotate(18deg) scale(1.06);
+    opacity: 0.68;
+  }
+}
+
+@keyframes hl-disco-sweep-right {
+  0%,
+  100% {
+    transform: rotate(22deg) scale(1);
+    opacity: 0.36;
+  }
+  50% {
+    transform: rotate(-18deg) scale(1.06);
+    opacity: 0.62;
+  }
+}
+
+@keyframes hl-disco-halo-pulse {
+  0%,
+  100% {
+    transform: translate(-50%, -50%) scale(0.92);
+    opacity: 0.42;
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.08);
+    opacity: 0.72;
+  }
+}
+
+@keyframes hl-status-glow-sweep {
+  0%,
+  100% {
+    transform: translateX(-18%);
+    opacity: 0.45;
+  }
+  50% {
+    transform: translateX(18%);
+    opacity: 0.85;
+  }
+}
+
+@keyframes hl-ecg-pulse-sweep {
+  0% {
+    stroke-dashoffset: 1120;
+    opacity: 0.9;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: -1120;
+    opacity: 0.85;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 90ms;
+    --dur-base: 90ms;
+    --dur-slow: 90ms;
+    --dur-stage: 90ms;
+  }
+
+  .hl-step-enter,
+  .hl-step-enter--back,
+  .hl-end-row {
+    animation-name: hl-fade-only !important;
+    animation-duration: var(--dur-instant) !important;
+  }
+
+  .hl-marquee--active .hl-marquee-track,
+  .hl-disco-beam,
+  .hl-disco-halo,
+  .hl-hud-agent-strip::before,
+  .hl-ecg-trace,
+  .hl-ecg-glow,
+  .hl-orbit-tile,
+  .hl-deck-wave-layer,
+  .hl-deck-wave-seam,
+  .hl-card-eyebrow--cue,
+  .hl-card-eyebrow--rear-in,
+  .hl-card-dot-fill,
+  .hl-card-status,
+  .hl-cue-energy-reveal {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+
+  @keyframes hl-fade-only {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}

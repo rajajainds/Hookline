@@ -1,0 +1,78 @@
+:root {
+  /* Afterglow core palette (Appendix A) */
+  --void: #0e0a1f;
+  --void-2: #1a1240;
+  --surface: #181233;
+  --raised: #221a47;
+  --line: #33285f;
+  --edge: #8a7cd8;
+  --ink: #f7f3ff;
+  --muted: #b3a8d8;
+  --on-color: #1b0714;
+  --flare: #ff4f8b;
+  --flare-hi: #ff93b7;
+  --flare-deep: #b01e5b;
+  --sun: #ffd23f;
+  --wave: #35d8ff;
+
+  /* Live deck role aliases */
+  --deck-a: var(--flare);
+  --deck-b: var(--wave);
+  --live-color: var(--deck-a);
+  --next-color: var(--deck-b);
+
+  /* Translucent layer & hairline tokens */
+  --flare-tint: #ff4f8b24;
+  --flare-glow: #ff4f8b33;
+  --flare-rim: #ff4f8b66;
+  --wave-tint: #35d8ff1f;
+  --wave-glow: #35d8ff33;
+  --sun-tint: #ffd23f1a;
+  --sun-band: #ffd23f2e;
+  --ink-sheen: #f7f3ff14;
+  --ink-ghost: #f7f3ff0a;
+  --edge-dim: #8a7cd873;
+  --backdrop: #0e0a1fe0;
+  --shadow-tint: #0e0a1f73;
+  --live-glow: var(--flare-glow);
+  --next-glow: var(--wave-glow);
+
+  /* Mix driver defaults (updated continuously by useMixVars on Live) */
+  --mix: 0;
+  --out: 1;
+  --in: 0;
+
+  /* Semantic compatibility aliases */
+  --bg: var(--void);
+  --fg: var(--ink);
+  --panel: var(--surface);
+  --accent: var(--flare);
+  --on-accent: var(--on-color);
+
+  /* Typography */
+  --font-display: "Unbounded", system-ui, sans-serif;
+  --font-body: "Figtree", system-ui, sans-serif;
+
+  /* Spacing & Shape */
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 48px;
+  --s8: 64px;
+  --r-btn: 10px;
+  --r-card: 14px;
+  --r-row: 12px;
+  --r-pill: 999px;
+  --radius: var(--r-btn);
+  --bw: 1.5px;
+  --bw-strong: 2px;
+  --bw-select: 2.5px;
+  --ring: 3px solid var(--sun);
+  --ring-offset: 3px;
+
+  /* Theme transition */
+  --transition-theme: 400ms;
+}
