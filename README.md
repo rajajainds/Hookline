@@ -161,3 +161,9 @@ npm run typecheck
 npm run lint
 npm run build
 ```
+
+---
+
+## Author
+
+Created by **Raja Jain** — LinkedIn: [@rajajainds](https://www.linkedin.com/in/rajajainds)
